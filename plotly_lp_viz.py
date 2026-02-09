@@ -1,7 +1,7 @@
 import plotly.graph_objects as go
 import numpy as np
 import plotly.io as pio
-pio.renderers.default = "notebook"
+# pio.renderers.default = "notebook"
 
 def _pairwise_intersections(A, b, tol=1e-9):
     A = np.asarray(A, dtype=float)
